@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+pymupdf
+pytesseract
+sentence-transformers
+scikit-learn
+supabase
+pymongo
+python-dotenv

@@ -1,0 +1,69 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==============================
+# Environnements virtuels
+# ==============================
+venv/
+.venv/
+env/
+
+# ==============================
+# Secrets et identifiants
+# ==============================
+.env
+.env.*
+.streamlit/secrets.toml
+mdp-database*
+*credentials*
+*secret*
+*.pem
+*.key
+
+# ==============================
+# Fichiers temporaires
+# ==============================
+*.log
+import.log
+import_log*
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Cache et tests
+# ==============================
+.pytest_cache/
+.streamlit/cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Bases de données locales
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Fichiers système
+# ==============================
+desktop.ini
